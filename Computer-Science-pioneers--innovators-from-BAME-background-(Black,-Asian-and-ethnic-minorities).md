@@ -55,7 +55,6 @@ Katherine Johnson was born in White Sulphur Springs, West Virginia, on August 26
 
 How old was Katherine Johnson when she got married?
 
-Katherine Johnson: NASA Mathematician — Appalachian Forest ...
 She was 18 years old. After graduating, she began working at black public school in Virginia. At this time, it was expected for women to stop working when they got married. Katherine wanted to continue working and secretly married her husband, James Goble.
 
 
@@ -74,9 +73,6 @@ What is Evelyn Boyd Granville's family life?
 
 Evelyn Boyd was born in Washington, D.C.; her father worked odd jobs due to the Great Depression but separated from her mother when Boyd was young. Boyd and her older sister were raised by her mother and aunt, who both worked at the Bureau of Engraving and Printing.
 
-What are some fun facts about Evelyn Sharp?
-
-She earned her commercial pilot's license when she was eighteen, bought a plane, took up barnstorming, became one of the first female airmail pilots, and became a flight instructor—all by the time she was twenty.
 
 Evelyn Boyd Granville is the second known Black woman to earn a PhD in mathematics. She died peacefully on June 27, 2023, in her Silver Spring, Mary- land, home at the age of 99.
 
@@ -170,20 +166,13 @@ Kimberly Bryant is the Founder and Executive Director of Black Girls CODE, a non
 
 What happened to Kimberly Bryant?
 
-Kimberly Bryant (technologist) - Wikipedia
+Kimberly Bryant (technologist)
 In August 2022, Bryant was formally fired, after which she filed a federal lawsuit alleging wrongful suspension, and that board members with a conflict of interest were pursuing "self-serving motives".
 
 Did Kimberly Bryant have children?
 Kimberly Bryant's Biography
 
 This disconnect continued into her professional life and eventually broached her personal life. Kimberly's daughter, Kai, inherited the same interest in math and science and the same lack of access to opportunities in the tech space as a young girl of colour.
-
-What does Kimberly Bryant do for a living?
-
-Engineer
-
-Kimberly Bryant / Profession
-Kimberly Bryant is the Founder and Executive Director of Black Girls CODE, a non-profit organization focused on introducing girls of colour (ages 7-17) to the field of technology and computer programming with a concentration on entrepreneurial concepts.
 
 How did Kimberly Bryant change the world?
 
@@ -195,8 +184,7 @@ She has received recognition for her work and was given the Jefferson Award for 
 
 ![download](https://github.com/user-attachments/assets/fa8b5f3f-cf94-4022-b2e7-b0ddceb33f23)
 
-I hoped you like my work!
+I hope you like my work!
 
-By Saif Uddin
-
+THANKS FOR LISTENING!
 

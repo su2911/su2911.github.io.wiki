@@ -1,7 +1,5 @@
 Made by Saif Uddin
 
-Welcome to the su2911.github.io wiki!
-
 
 Today you are going to learn about different and successful people from BAME(Black, Asian, and ethnic minorities). 
 

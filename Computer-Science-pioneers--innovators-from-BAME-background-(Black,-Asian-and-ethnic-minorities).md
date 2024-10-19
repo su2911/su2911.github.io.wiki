@@ -55,7 +55,7 @@ Katherine Johnson was born in White Sulphur Springs, West Virginia, on August 26
 
 How old was Katherine Johnson when she got married?
 
-She was 18 years old. After graduating, she began working at black public school in Virginia. At this time, it was expected for women to stop working when they got married. Katherine wanted to continue working and secretly married her husband, James Goble.
+She was 18 years old. After graduating, she began working at black public school in Virginia. At this time, it was expected for women to stop working when they got married. Katherine wanted to continue working and secretly married her husband, James Goble.She sadly passed away on 24 February 2020.
 
 
 Next in line is Evelyn Boyd Granville!
@@ -100,6 +100,7 @@ Roy Clay reshaped and redefined Silicon Valley itself. Years before the U.S. Sup
 What awards did Roy Clay win?
 
 In 2002, Clay was elected by the African American Museum and Library at Oakland as one of the most important African-Americans working in technology. San Mateo County awarded ROD-L Electronics the Dads Count Family Friendly Employer Award, and Clay was inducted into the Silicon Valley Hall of Fame in 2003.
+He also sadly passed away this year on 22 september.
 
 3 more Left!
 
